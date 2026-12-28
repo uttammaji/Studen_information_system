@@ -19,6 +19,8 @@ import { errorMiddleware } from './src/server/middleware/errorMiddleware.js';
 
 dotenv.config();
 
+
+
 async function startServer() {
   const app = express();
   const PORT = parseInt(process.env.PORT || '3000', 10);
